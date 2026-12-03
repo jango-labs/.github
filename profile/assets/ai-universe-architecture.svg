@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" role="img" aria-label="AI Universe architecture: owner, orchestrator, ten specialist agents, a gateway that checks every action, shared services, and local storage and models." font-family="'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif">
+<title>AI Universe architecture: owner, orchestrator, ten specialist agents, a gateway that checks every action, shared services, and local storage and models.</title>
+<defs>
+  <linearGradient id="abg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1424"/><stop offset="0.6" stop-color="#0D1829"/><stop offset="1" stop-color="#111827"/>
+  </linearGradient>
+  <radialGradient id="aglow" cx="0.5" cy="0.52" r="0.6">
+    <stop offset="0" stop-color="#478BC9" stop-opacity="0.22"/><stop offset="0.55" stop-color="#478BC9" stop-opacity="0.05"/><stop offset="1" stop-color="#478BC9" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="agrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#F2F6FC" stroke-opacity="0.025" stroke-width="1"/>
+  </pattern>
+  <clipPath id="aclip"><rect width="1600" height="820" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#aclip)">
+<rect width="1600" height="820" fill="url(#abg)"/>
+<rect width="1600" height="820" fill="url(#agrid)"/>
+<rect width="1600" height="820" fill="url(#aglow)"/>
+<text x="88" y="92" font-size="15" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="4.2">ARCHITECTURE</text>
+<text x="88" y="140" font-size="40" font-weight="500" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.4">Every action passes one checkpoint</text>
+<text x="88" y="176" font-size="20" font-weight="300" fill="#A9BED0" text-anchor="start">The model reasons; code enforces the rules; the owner decides.</text>
+<rect x="88" y="220" width="1252" height="64" rx="12" fill="#13273D" fill-opacity="0.55" stroke="#478BC9" stroke-opacity="0.35"/>
+<text x="116" y="259.0" font-size="15" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="2.6">OWNER</text>
+<text x="388" y="259.0" font-size="18" font-weight="400" fill="#A9BED0" text-anchor="start" opacity="0.95">Dashboard  ·  Ask box on every page  ·  Claude apps via MCP</text>
+<line x1="714.0" y1="284" x2="714.0" y2="309" stroke="#6CB1C6" stroke-opacity="0.6" stroke-width="1.5"/>
+<path d="M709.0 307 L714.0 315 L719.0 307" fill="none" stroke="#6CB1C6" stroke-opacity="0.8" stroke-width="1.5"/>
+<rect x="88" y="316" width="1252" height="64" rx="12" fill="#13273D" fill-opacity="0.55" stroke="#478BC9" stroke-opacity="0.35"/>
+<text x="116" y="355.0" font-size="15" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="2.6">ORCHESTRATOR</text>
+<text x="388" y="355.0" font-size="18" font-weight="400" fill="#A9BED0" text-anchor="start" opacity="0.95">Intent routing  ·  least-context prompts  ·  overclaim check</text>
+<line x1="714.0" y1="380" x2="714.0" y2="405" stroke="#6CB1C6" stroke-opacity="0.6" stroke-width="1.5"/>
+<path d="M709.0 403 L714.0 411 L719.0 403" fill="none" stroke="#6CB1C6" stroke-opacity="0.8" stroke-width="1.5"/>
+<rect x="88" y="412" width="1252" height="92" rx="12" fill="#13273D" fill-opacity="0.35" stroke="#478BC9" stroke-opacity="0.25" stroke-dasharray="3 5"/>
+<text x="116" y="440" font-size="13" font-weight="600" fill="#A9BED0" text-anchor="start" letter-spacing="2.4">TEN SPECIALIST AGENTS</text>
+<rect x="116.0" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="172.0" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Schedule</text>
+<rect x="237.8" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="293.8" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Travel</text>
+<rect x="359.6" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="415.6" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Home</text>
+<rect x="481.4" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="537.4" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Knowledge</text>
+<rect x="603.2" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="659.2" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Photography</text>
+<rect x="725.0" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="781.0" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Meals</text>
+<rect x="846.8" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="902.8" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Health</text>
+<rect x="968.6" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="1024.6" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Admin</text>
+<rect x="1090.4" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="1146.4" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Purchases</text>
+<rect x="1212.2" y="454" width="112" height="34" rx="17" fill="#0B1424" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<text x="1268.2" y="476" font-size="14" font-weight="500" fill="#F2F6FC" text-anchor="middle">Money</text>
+<line x1="714.0" y1="504" x2="714.0" y2="529" stroke="#6CB1C6" stroke-opacity="0.6" stroke-width="1.5"/>
+<path d="M709.0 527 L714.0 535 L719.0 527" fill="none" stroke="#6CB1C6" stroke-opacity="0.8" stroke-width="1.5"/>
+<rect x="88" y="536" width="1252" height="72" rx="12" fill="#16324E" fill-opacity="0.9" stroke="#6CB1C6" stroke-opacity="0.9"/>
+<text x="116" y="579.0" font-size="15" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="2.6">GATEWAY</text>
+<text x="388" y="579.0" font-size="18" font-weight="400" fill="#F2F6FC" text-anchor="start">Tool allow-list  ·  approvals  ·  capped standing permissions  ·  hash-chained audit  ·  undo</text>
+<line x1="714.0" y1="608" x2="714.0" y2="633" stroke="#6CB1C6" stroke-opacity="0.6" stroke-width="1.5"/>
+<path d="M709.0 631 L714.0 639 L719.0 631" fill="none" stroke="#6CB1C6" stroke-opacity="0.8" stroke-width="1.5"/>
+<rect x="88" y="640" width="1252" height="64" rx="12" fill="#13273D" fill-opacity="0.55" stroke="#478BC9" stroke-opacity="0.35"/>
+<text x="116" y="679.0" font-size="15" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="2.6">SHARED SERVICES</text>
+<text x="388" y="679.0" font-size="18" font-weight="400" fill="#A9BED0" text-anchor="start" opacity="0.95">Calendar &amp; tasks  ·  review queue  ·  encrypted document vault  ·  memory  ·  scheduler</text>
+<rect x="88.0" y="736" width="301.0" height="56" rx="10" fill="#0B1424" stroke="#478BC9" stroke-opacity="0.3"/>
+<text x="110.0" y="761" font-size="16" font-weight="600" fill="#F2F6FC" text-anchor="start">SQLite stores</text>
+<text x="110.0" y="781" font-size="14" font-weight="400" fill="#A9BED0" text-anchor="start">on the owner's Mac</text>
+<rect x="405.0" y="736" width="301.0" height="56" rx="10" fill="#0B1424" stroke="#478BC9" stroke-opacity="0.3"/>
+<text x="427.0" y="761" font-size="16" font-weight="600" fill="#F2F6FC" text-anchor="start">macOS Keychain</text>
+<text x="427.0" y="781" font-size="14" font-weight="400" fill="#A9BED0" text-anchor="start">secrets · backup key</text>
+<rect x="722.0" y="736" width="301.0" height="56" rx="10" fill="#0B1424" stroke="#478BC9" stroke-opacity="0.3"/>
+<text x="744.0" y="761" font-size="16" font-weight="600" fill="#F2F6FC" text-anchor="start">Local model</text>
+<text x="744.0" y="781" font-size="14" font-weight="400" fill="#A9BED0" text-anchor="start">Ollama, by default</text>
+<rect x="1039.0" y="736" width="301.0" height="56" rx="10" fill="#0B1424" stroke="#478BC9" stroke-opacity="0.3"/>
+<text x="1061.0" y="761" font-size="16" font-weight="600" fill="#F2F6FC" text-anchor="start">Claude</text>
+<text x="1061.0" y="781" font-size="14" font-weight="400" fill="#A9BED0" text-anchor="start">optional; health &amp; money blocked</text>
+<line x1="88" y1="720" x2="1340" y2="720" stroke="#478BC9" stroke-opacity="0.18"/>
+<path d="M1340 572 H1410 V252 H1348" fill="none" stroke="#6CB1C6" stroke-opacity="0.75" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M1355 247 L1347 252 L1355 257" fill="none" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1430" y="398" font-size="13" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="2.4">APPROVAL</text>
+<text x="1430" y="420" font-size="13" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="2.4">REQUIRED</text>
+<text x="1430" y="450" font-size="15" font-weight="400" fill="#A9BED0" text-anchor="start">Proposals wait</text>
+<text x="1430" y="470" font-size="15" font-weight="400" fill="#A9BED0" text-anchor="start">for the owner;</text>
+<text x="1430" y="490" font-size="15" font-weight="400" fill="#A9BED0" text-anchor="start">they expire in 24 h.</text>
+</g>
+<rect x="0.5" y="0.5" width="1599" height="819" rx="18" fill="none" stroke="#22374F" stroke-width="1"/>
+</svg>

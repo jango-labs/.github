@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" role="img" aria-label="AI Universe — flagship platform: a private multi-agent AI ecosystem with ten specialist agents, one safety gateway and 445 automated tests." font-family="'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif">
+<title>AI Universe — flagship platform: a private multi-agent AI ecosystem with ten specialist agents, one safety gateway and 445 automated tests.</title>
+<defs>
+  <linearGradient id="ubg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1424"/><stop offset="0.6" stop-color="#0D1829"/><stop offset="1" stop-color="#111827"/>
+  </linearGradient>
+  <radialGradient id="uglow" cx="0.74" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#478BC9" stop-opacity="0.22"/><stop offset="0.55" stop-color="#478BC9" stop-opacity="0.05"/><stop offset="1" stop-color="#478BC9" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="uglow2" cx="0.1" cy="0.05" r="0.4">
+    <stop offset="0" stop-color="#6CB1C6" stop-opacity="0.14"/><stop offset="1" stop-color="#6CB1C6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="ugrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#F2F6FC" stroke-opacity="0.025" stroke-width="1"/>
+  </pattern>
+  <clipPath id="uclip"><rect width="1600" height="640" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#uclip)">
+<rect width="1600" height="640" fill="url(#ubg)"/>
+<rect width="1600" height="640" fill="url(#ugrid)"/>
+<rect width="1600" height="640" fill="url(#uglow)"/>
+<rect width="1600" height="640" fill="url(#uglow2)"/>
+<text x="88" y="120" font-size="15" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="4.2">FLAGSHIP PLATFORM</text>
+<text x="88" y="196" font-size="74" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="-1">AI Universe</text>
+<text x="88" y="254" font-size="25" font-weight="300" fill="#A9BED0" text-anchor="start">A private, multi-agent AI ecosystem for everyday</text>
+<text x="88" y="290" font-size="25" font-weight="300" fill="#A9BED0" text-anchor="start">life. One orchestrator routes each request to a</text>
+<text x="88" y="326" font-size="25" font-weight="300" fill="#A9BED0" text-anchor="start">specialist; one gateway checks every action;</text>
+<text x="88" y="362" font-size="25" font-weight="300" fill="#A9BED0" text-anchor="start">the owner approves what matters.</text>
+<line x1="88" y1="448" x2="224" y2="448" stroke="#478BC9" stroke-opacity="0.45"/>
+<text x="88" y="504" font-size="46" font-weight="500" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.5">10</text>
+<text x="88" y="534" font-size="16" font-weight="400" fill="#A9BED0" text-anchor="start">specialist agents</text>
+<line x1="260" y1="448" x2="396" y2="448" stroke="#478BC9" stroke-opacity="0.45"/>
+<text x="260" y="504" font-size="46" font-weight="500" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.5">1</text>
+<text x="260" y="534" font-size="16" font-weight="400" fill="#A9BED0" text-anchor="start">safety gateway</text>
+<line x1="432" y1="448" x2="568" y2="448" stroke="#478BC9" stroke-opacity="0.45"/>
+<text x="432" y="504" font-size="46" font-weight="500" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.5">445</text>
+<text x="432" y="534" font-size="16" font-weight="400" fill="#A9BED0" text-anchor="start">automated tests</text>
+<line x1="604" y1="448" x2="740" y2="448" stroke="#478BC9" stroke-opacity="0.45"/>
+<text x="604" y="504" font-size="46" font-weight="500" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.5">Local</text>
+<text x="604" y="534" font-size="16" font-weight="400" fill="#A9BED0" text-anchor="start">AI model by default</text>
+<text x="88" y="590" font-size="16" font-weight="500" fill="#6F86A0" text-anchor="start" letter-spacing="0.6">Beta  ·  v0.9.0  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP</text>
+<circle cx="1170" cy="320" r="250" fill="none" stroke="#478BC9" stroke-opacity="0.1"/>
+<circle cx="1170" cy="320" r="205" fill="none" stroke="#478BC9" stroke-opacity="0.22"/>
+<circle cx="1170" cy="320" r="118" fill="none" stroke="#6CB1C6" stroke-opacity="0.35" stroke-dasharray="3 6"/>
+<circle cx="1170" cy="320" r="60" fill="none" stroke="#478BC9" stroke-opacity="0.5"/>
+<defs><radialGradient id="ucore"><stop offset="0" stop-color="#478BC9" stop-opacity="0.55"/><stop offset="1" stop-color="#478BC9" stop-opacity="0"/></radialGradient></defs>
+<circle cx="1170" cy="320" r="110" fill="url(#ucore)"/>
+<circle cx="1170" cy="320" r="44" fill="#13273D" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1170" y="324" dx="0.8" font-size="11" font-weight="600" fill="#F2F6FC" text-anchor="middle" letter-spacing="1.6">ORCHESTRATOR</text>
+<text x="1170" y="194" dx="1.2" font-size="11" font-weight="600" fill="#6CB1C6" text-anchor="middle" letter-spacing="2.4" opacity="0.9">SAFETY GATEWAY</text>
+<line x1="1170.0" y1="260.0" x2="1170.0" y2="115.0" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1170.0" cy="115.0" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1170.0" cy="115.0" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1170.0" y="81.0" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="middle" opacity="0.92">Schedule</text>
+<line x1="1205.3" y1="271.5" x2="1290.5" y2="154.2" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1290.5" cy="154.2" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1290.5" cy="154.2" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1311.1" y="130.8" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="start" opacity="0.92">Travel</text>
+<line x1="1227.1" y1="301.5" x2="1365.0" y2="256.7" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1365.0" cy="256.7" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1365.0" cy="256.7" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1398.3" y="250.8" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="start" opacity="0.92">Home</text>
+<line x1="1227.1" y1="338.5" x2="1365.0" y2="383.3" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1365.0" cy="383.3" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1365.0" cy="383.3" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1398.3" y="399.2" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="start" opacity="0.92">Knowledge</text>
+<line x1="1205.3" y1="368.5" x2="1290.5" y2="485.8" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1290.5" cy="485.8" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1290.5" cy="485.8" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1311.1" y="519.2" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="start" opacity="0.92">Photography</text>
+<line x1="1170.0" y1="380.0" x2="1170.0" y2="525.0" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1170.0" cy="525.0" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1170.0" cy="525.0" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1170.0" y="573.0" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="middle" opacity="0.92">Meals</text>
+<line x1="1134.7" y1="368.5" x2="1049.5" y2="485.8" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1049.5" cy="485.8" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1049.5" cy="485.8" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1028.9" y="519.2" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="end" opacity="0.92">Health</text>
+<line x1="1112.9" y1="338.5" x2="975.0" y2="383.3" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="975.0" cy="383.3" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="975.0" cy="383.3" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="941.7" y="399.2" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="end" opacity="0.92">Admin</text>
+<line x1="1112.9" y1="301.5" x2="975.0" y2="256.7" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="975.0" cy="256.7" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="975.0" cy="256.7" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="941.7" y="250.8" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="end" opacity="0.92">Purchases</text>
+<line x1="1134.7" y1="271.5" x2="1049.5" y2="154.2" stroke="#478BC9" stroke-opacity="0.28"/>
+<circle cx="1049.5" cy="154.2" r="16" fill="#6CB1C6" fill-opacity="0.10"/>
+<circle cx="1049.5" cy="154.2" r="6" fill="#0B1424" stroke="#6CB1C6" stroke-width="1.5"/>
+<text x="1028.9" y="130.8" font-size="15" font-weight="500" fill="#F2F6FC" text-anchor="end" opacity="0.92">Money</text>
+</g>
+<rect x="0.5" y="0.5" width="1599" height="639" rx="18" fill="none" stroke="#22374F" stroke-width="1"/>
+</svg>

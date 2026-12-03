@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="AI PhotoVault — self-hosted photography library with semantic search and curation. Release candidate." font-family="'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif">
+<title>AI PhotoVault — self-hosted photography library with semantic search and curation. Release candidate.</title>
+<defs>
+  <linearGradient id="photbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1424"/><stop offset="0.6" stop-color="#0D1829"/><stop offset="1" stop-color="#111827"/>
+  </linearGradient>
+  <radialGradient id="photglow" cx="0.85" cy="0.12" r="0.6">
+    <stop offset="0" stop-color="#478BC9" stop-opacity="0.22"/><stop offset="0.55" stop-color="#478BC9" stop-opacity="0.05"/><stop offset="1" stop-color="#478BC9" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="photgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#F2F6FC" stroke-opacity="0.025" stroke-width="1"/>
+  </pattern>
+  <clipPath id="photclip"><rect width="800" height="600" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#photclip)">
+<rect width="800" height="600" fill="url(#photbg)"/>
+<rect width="800" height="600" fill="url(#photgrid)"/>
+<rect width="800" height="600" fill="url(#photglow)"/>
+<defs><clipPath id="apclip"><circle cx="652" cy="128" r="54"/></clipPath></defs>
+<g clip-path="url(#apclip)">
+<line x1="674.0" y1="128.0" x2="674.0" y2="198.0" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<line x1="663.0" y1="147.1" x2="602.4" y2="182.1" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<line x1="641.0" y1="147.1" x2="580.4" y2="112.1" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<line x1="630.0" y1="128.0" x2="630.0" y2="58.0" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<line x1="641.0" y1="108.9" x2="701.6" y2="73.9" stroke="#6CB1C6" stroke-opacity="0.45"/>
+<line x1="663.0" y1="108.9" x2="723.6" y2="143.9" stroke="#6CB1C6" stroke-opacity="0.45"/>
+</g>
+<circle cx="652" cy="128" r="62" fill="none" stroke="#478BC9" stroke-opacity="0.6"/>
+<circle cx="652" cy="128" r="54" fill="none" stroke="#478BC9" stroke-opacity="0.2"/>
+<polygon points="674.0,128.0 663.0,147.1 641.0,147.1 630.0,128.0 641.0,108.9 663.0,108.9" fill="#6CB1C6" fill-opacity="0.15" stroke="#6CB1C6" stroke-width="1.6"/>
+<text x="52" y="82" font-size="15" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="4.2">PHOTOGRAPHY LIBRARY</text>
+<text x="52" y="140" font-size="46" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.6">AI PhotoVault</text>
+<text x="52" y="190" font-size="21" font-weight="300" fill="#A9BED0" text-anchor="start">A private, self-hosted photography library with</text>
+<text x="52" y="221" font-size="21" font-weight="300" fill="#A9BED0" text-anchor="start">meaning-based search and intelligent curation.</text>
+<text x="52" y="252" font-size="21" font-weight="300" fill="#A9BED0" text-anchor="start">Originals are never modified.</text>
+<line x1="52" y1="388" x2="748" y2="388" stroke="#478BC9" stroke-opacity="0.22"/>
+<rect x="52" y="420" width="10" height="2" fill="#6CB1C6"/>
+<text x="76" y="428" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">Natural-language and visual-similarity search</text>
+<rect x="52" y="454" width="10" height="2" fill="#6CB1C6"/>
+<text x="76" y="462" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">AI Curator with plain-language reasons</text>
+<rect x="52" y="488" width="10" height="2" fill="#6CB1C6"/>
+<text x="76" y="496" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">Duplicates, versions and offline map</text>
+<rect x="52" y="536" width="152" height="34" rx="17" fill="#478BC9" fill-opacity="0.16" stroke="#478BC9" stroke-opacity="0.6"/>
+<text x="127.8" y="558" dx="0.3" font-size="14" font-weight="600" fill="#F2F6FC" text-anchor="middle" letter-spacing="0.6">RC · v1.0.0-rc.2</text>
+<text x="221.6" y="558" font-size="15" font-weight="500" fill="#7F95AB" text-anchor="start" letter-spacing="0.3">PostgreSQL · pgvector · Ollama</text>
+<text x="748" y="558" font-size="13" font-weight="600" fill="#6CB1C6" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
+</g>
+<rect x="0.5" y="0.5" width="799" height="599" rx="22" fill="none" stroke="#22374F" stroke-width="1"/>
+</svg>
