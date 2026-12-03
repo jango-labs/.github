@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Global Defense Intelligence — cited defense reporting on a 3D globe. Beta, 262 tests." font-family="'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif">
+<title>Global Defense Intelligence — cited defense reporting on a 3D globe. Beta, 262 tests.</title>
+<defs>
+  <linearGradient id="gdibg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0B1424"/><stop offset="0.6" stop-color="#0D1829"/><stop offset="1" stop-color="#111827"/>
+  </linearGradient>
+  <radialGradient id="gdiglow" cx="0.85" cy="0.12" r="0.6">
+    <stop offset="0" stop-color="#478BC9" stop-opacity="0.22"/><stop offset="0.55" stop-color="#478BC9" stop-opacity="0.05"/><stop offset="1" stop-color="#478BC9" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="gdigrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#F2F6FC" stroke-opacity="0.025" stroke-width="1"/>
+  </pattern>
+  <clipPath id="gdiclip"><rect width="800" height="600" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#gdiclip)">
+<rect width="800" height="600" fill="url(#gdibg)"/>
+<rect width="800" height="600" fill="url(#gdigrid)"/>
+<rect width="800" height="600" fill="url(#gdiglow)"/>
+<circle cx="652" cy="128" r="64" fill="#478BC9" fill-opacity="0.06" stroke="#478BC9" stroke-opacity="0.6"/>
+<ellipse cx="652" cy="128" rx="19.2" ry="64" fill="none" stroke="#6CB1C6" stroke-opacity="0.3"/>
+<ellipse cx="652" cy="128" rx="39.7" ry="64" fill="none" stroke="#6CB1C6" stroke-opacity="0.3"/>
+<ellipse cx="652" cy="128" rx="56.3" ry="64" fill="none" stroke="#6CB1C6" stroke-opacity="0.3"/>
+<ellipse cx="652" cy="88" rx="50.0" ry="6.0" fill="none" stroke="#6CB1C6" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="110" rx="61.4" ry="7.4" fill="none" stroke="#6CB1C6" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="128" rx="64.0" ry="7.7" fill="none" stroke="#6CB1C6" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="146" rx="61.4" ry="7.4" fill="none" stroke="#6CB1C6" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="168" rx="50.0" ry="6.0" fill="none" stroke="#6CB1C6" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="128" rx="86" ry="22" transform="rotate(-18 652 128)" fill="none" stroke="#6CB1C6" stroke-opacity="0.55" stroke-dasharray="2 5"/>
+<circle cx="632" cy="102" r="3" fill="#6CB1C6"/><circle cx="632" cy="102" r="9" fill="#6CB1C6" fill-opacity="0.15"/>
+<circle cx="680" cy="136" r="3" fill="#6CB1C6"/><circle cx="680" cy="136" r="9" fill="#6CB1C6" fill-opacity="0.15"/>
+<circle cx="646" cy="162" r="3" fill="#6CB1C6"/><circle cx="646" cy="162" r="9" fill="#6CB1C6" fill-opacity="0.15"/>
+<circle cx="692" cy="98" r="3" fill="#6CB1C6"/><circle cx="692" cy="98" r="9" fill="#6CB1C6" fill-opacity="0.15"/>
+<text x="52" y="82" font-size="15" font-weight="600" fill="#6CB1C6" text-anchor="start" letter-spacing="4.2">DEFENSE &amp; SECURITY INTELLIGENCE</text>
+<text x="52" y="140" font-size="42" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.6">Global Defense</text>
+<text x="52" y="188" font-size="42" font-weight="600" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.6">Intelligence</text>
+<text x="52" y="238" font-size="21" font-weight="300" fill="#A9BED0" text-anchor="start">Public defense reporting organised by country and</text>
+<text x="52" y="269" font-size="21" font-weight="300" fill="#A9BED0" text-anchor="start">domain on an interactive 3D globe, with a daily</text>
+<text x="52" y="300" font-size="21" font-weight="300" fill="#A9BED0" text-anchor="start">briefing in which every statement is cited.</text>
+<line x1="52" y1="388" x2="748" y2="388" stroke="#478BC9" stroke-opacity="0.22"/>
+<rect x="52" y="420" width="10" height="2" fill="#6CB1C6"/>
+<text x="76" y="428" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">Statement-level citation validation</text>
+<rect x="52" y="454" width="10" height="2" fill="#6CB1C6"/>
+<text x="76" y="462" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">Evidence levels for market intelligence</text>
+<rect x="52" y="488" width="10" height="2" fill="#6CB1C6"/>
+<text x="76" y="496" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">Multilingual intake with provenance</text>
+<rect x="52" y="536" width="126" height="34" rx="17" fill="#478BC9" fill-opacity="0.16" stroke="#478BC9" stroke-opacity="0.6"/>
+<text x="114.9" y="558" dx="0.3" font-size="14" font-weight="600" fill="#F2F6FC" text-anchor="middle" letter-spacing="0.6">BETA · v0.9.0</text>
+<text x="195.8" y="558" font-size="15" font-weight="500" fill="#7F95AB" text-anchor="start" letter-spacing="0.3">262 tests  ·  Python · PostgreSQL · Three.js</text>
+<text x="748" y="558" font-size="13" font-weight="600" fill="#6CB1C6" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
+</g>
+<rect x="0.5" y="0.5" width="799" height="599" rx="22" fill="none" stroke="#22374F" stroke-width="1"/>
+</svg>

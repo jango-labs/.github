@@ -1,28 +1,46 @@
 <p align="center">
-  <img src="jango-labs-banner.svg" alt="Jango Labs" width="100%">
+  <img src="assets/jango-labs-hero.svg" width="100%" alt="Jango Labs — Intelligence with purpose. Building intelligent systems for real-world challenges.">
 </p>
 
-**Jango Labs** is the independent portfolio of applied-AI software built by Jango Unwalla: practical tools that run on your own machine, keep data private, separate what is computed from what an AI model writes, and say clearly what is verified and what is not.
+<p align="center">
+  <img src="assets/section-flagship.svg" width="100%" alt="01 — Flagship: the platform at the centre">
+</p>
 
-## Projects
+<p align="center">
+  <a href="https://github.com/jango-labs/ai-universe"><img src="assets/ai-universe-hero.svg" width="100%" alt="AI Universe — a private multi-agent AI ecosystem: ten specialist agents, one safety gateway, 445 automated tests. Beta, v0.9.0."></a>
+</p>
 
-| Project | What it does | Status |
-|---|---|---|
-| [AI Universe](https://github.com/jango-labs/ai-universe) | A private, approval-first personal AI hub with ten domain agents, plus its WebGL homepage | Beta |
-| [The Oracle — AI Second Brain](https://github.com/jango-labs/oracle-second-brain) | Local-first personal knowledge base: capture, local-AI extraction, cited answers | Beta |
-| [AI PhotoVault](https://github.com/jango-labs/ai-photovault) | Self-hosted photography library with semantic search and AI curation | Release candidate |
-| [GovCon Intelligence Agent](https://github.com/jango-labs/govcon-intelligence-agent) | Finds and scores U.S. federal contracting opportunities from free public sources | Beta |
-| [Global Defense Intelligence](https://github.com/jango-labs/global-defense-intelligence) | Public defense reporting on a 3D globe with a cited daily briefing | Beta |
-| [GeoFusion AI](https://github.com/jango-labs/geofusion-ai) | Local geospatial data fusion with deterministic analysis and AI explanation | Beta (demonstration) |
-| [AI Prompt Library](https://github.com/jango-labs/ai-prompt-library) | Private prompt manager with forgiving full-text search | Release candidate |
+<p align="center">
+  <a href="https://github.com/jango-labs/ai-universe"><img src="assets/ai-universe-architecture.svg" width="100%" alt="AI Universe architecture: owner, orchestrator, ten specialist agents, a gateway that checks every action, shared services, local storage and models."></a>
+</p>
 
-## Principles
+<p align="center">
+  <img src="assets/section-portfolio.svg" width="100%" alt="02 — Portfolio: systems built for specific problems">
+</p>
 
-- **Local first.** Services bind to `127.0.0.1`; AI runs on local models unless you choose otherwise.
-- **Evidence before eloquence.** Numbers come from code; AI explains them and cites its sources, or says it does not know.
-- **People approve consequential actions.** Nothing is sent, bought, deleted or published without the owner's approval.
-- **Honest status.** Every README separates what is implemented and tested from what is planned.
+<p align="center">
+  <a href="https://github.com/jango-labs/oracle-second-brain"><img src="assets/oracle-card.svg" width="49%" alt="The Oracle — AI second brain. Beta, 313 tests."></a>
+  <a href="https://github.com/jango-labs/global-defense-intelligence"><img src="assets/gdi-card.svg" width="49%" alt="Global Defense Intelligence — cited defense reporting on a 3D globe. Beta, 262 tests."></a>
+</p>
 
-## How these projects are built
+<p align="center">
+  <a href="https://github.com/jango-labs/geofusion-ai"><img src="assets/geofusion-card.svg" width="49%" alt="GeoFusion AI — local geospatial data fusion. Beta demonstration, 138 tests."></a>
+  <a href="https://github.com/jango-labs/govcon-intelligence-agent"><img src="assets/govcon-card.svg" width="49%" alt="GovCon Intelligence Agent — federal contracting opportunities with transparent scoring. Beta."></a>
+</p>
 
-Each project is conceived, specified and reviewed by me and implemented through AI-assisted development with Anthropic's Claude Code, then tested and refined through real use. Licences: MIT unless a repository states otherwise.
+<p align="center">
+  <a href="https://github.com/jango-labs/ai-photovault"><img src="assets/photovault-card.svg" width="49%" alt="AI PhotoVault — self-hosted photography library with semantic search. Release candidate."></a>
+  <a href="https://github.com/jango-labs/ai-prompt-library"><img src="assets/prompt-library-card.svg" width="49%" alt="AI Prompt Library — private, local prompt manager. Release candidate."></a>
+</p>
+
+<p align="center">
+  <img src="assets/section-principles.svg" width="100%" alt="03 — Principles: what does not change between projects">
+</p>
+
+<p align="center">
+  <img src="assets/design-philosophy.svg" width="100%" alt="Design principles: local first; evidence before eloquence; people decide; honest status.">
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Jango Labs — an independent portfolio of applied-AI systems by Jango Unwalla. MIT licensed.">
+</p>
