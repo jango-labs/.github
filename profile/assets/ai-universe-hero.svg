@@ -38,7 +38,7 @@
 <line x1="604" y1="448" x2="740" y2="448" stroke="#478BC9" stroke-opacity="0.45"/>
 <text x="604" y="504" font-size="46" font-weight="500" fill="#F2F6FC" text-anchor="start" letter-spacing="-0.5">Local</text>
 <text x="604" y="534" font-size="16" font-weight="400" fill="#A9BED0" text-anchor="start">AI model by default</text>
-<text x="88" y="590" font-size="16" font-weight="500" fill="#6F86A0" text-anchor="start" letter-spacing="0.6">Beta  ·  v0.9.0  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP</text>
+<text x="88" y="590" font-size="16" font-weight="500" fill="#6F86A0" text-anchor="start" letter-spacing="0.6">In active use  ·  Community Edition v1.0.0-rc.1  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP</text>
 <circle cx="1170" cy="320" r="250" fill="none" stroke="#478BC9" stroke-opacity="0.1"/>
 <circle cx="1170" cy="320" r="205" fill="none" stroke="#478BC9" stroke-opacity="0.22"/>
 <circle cx="1170" cy="320" r="118" fill="none" stroke="#6CB1C6" stroke-opacity="0.35" stroke-dasharray="3 6"/>
