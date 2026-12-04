@@ -16,40 +16,40 @@
 <rect width="1600" height="560" fill="url(#pbg)"/>
 <rect width="1600" height="560" fill="url(#pgrid)"/>
 <rect width="1600" height="560" fill="url(#pglow)"/>
-<text x="88" y="100" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="4.2">DESIGN PRINCIPLES</text>
+<text x="88" y="100" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="4.2">DESIGN PRINCIPLES</text>
 <text x="88" y="150" font-size="42" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.4">How every Jango Labs system is built</text>
 <rect x="88.0" y="206" width="332.0" height="290" rx="16" fill="#E3EBF4" fill-opacity="0.45" stroke="#2F6FAE" stroke-opacity="0.28"/>
-<rect x="88.0" y="206" width="332.0" height="3" fill="#2B7C95" fill-opacity="0.9"/>
-<text x="118.0" y="268" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">01</text>
+<rect x="88.0" y="206" width="332.0" height="3" fill="#216A80" fill-opacity="0.9"/>
+<text x="118.0" y="268" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">01</text>
 <text x="118.0" y="318" font-size="26" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.2">Local first</text>
-<text x="118.0" y="368" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">Services bind to 127.0.0.1.</text>
-<text x="118.0" y="397" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">AI runs on local models</text>
-<text x="118.0" y="426" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">unless the owner chooses</text>
-<text x="118.0" y="455" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">otherwise.</text>
+<text x="118.0" y="368" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">Services bind to 127.0.0.1.</text>
+<text x="118.0" y="397" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">AI runs on local models</text>
+<text x="118.0" y="426" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">unless the owner chooses</text>
+<text x="118.0" y="455" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">otherwise.</text>
 <rect x="452.0" y="206" width="332.0" height="290" rx="16" fill="#E3EBF4" fill-opacity="0.45" stroke="#2F6FAE" stroke-opacity="0.28"/>
 <rect x="452.0" y="206" width="332.0" height="3" fill="#2F6FAE" fill-opacity="0.5"/>
-<text x="482.0" y="268" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">02</text>
+<text x="482.0" y="268" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">02</text>
 <text x="482.0" y="318" font-size="23" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.2">Evidence before eloquence</text>
-<text x="482.0" y="368" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">Numbers come from code.</text>
-<text x="482.0" y="397" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">AI explains and cites its</text>
-<text x="482.0" y="426" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">sources, or says it does</text>
-<text x="482.0" y="455" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">not know.</text>
+<text x="482.0" y="368" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">Numbers come from code.</text>
+<text x="482.0" y="397" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">AI explains and cites its</text>
+<text x="482.0" y="426" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">sources, or says it does</text>
+<text x="482.0" y="455" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">not know.</text>
 <rect x="816.0" y="206" width="332.0" height="290" rx="16" fill="#E3EBF4" fill-opacity="0.45" stroke="#2F6FAE" stroke-opacity="0.28"/>
 <rect x="816.0" y="206" width="332.0" height="3" fill="#2F6FAE" fill-opacity="0.5"/>
-<text x="846.0" y="268" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">03</text>
+<text x="846.0" y="268" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">03</text>
 <text x="846.0" y="318" font-size="26" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.2">People decide</text>
-<text x="846.0" y="368" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">Nothing is sent, bought,</text>
-<text x="846.0" y="397" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">deleted or published</text>
-<text x="846.0" y="426" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">without the owner's</text>
-<text x="846.0" y="455" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">approval.</text>
+<text x="846.0" y="368" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">Nothing is sent, bought,</text>
+<text x="846.0" y="397" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">deleted or published</text>
+<text x="846.0" y="426" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">without the owner's</text>
+<text x="846.0" y="455" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">approval.</text>
 <rect x="1180.0" y="206" width="332.0" height="290" rx="16" fill="#E3EBF4" fill-opacity="0.45" stroke="#2F6FAE" stroke-opacity="0.28"/>
 <rect x="1180.0" y="206" width="332.0" height="3" fill="#2F6FAE" fill-opacity="0.5"/>
-<text x="1210.0" y="268" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">04</text>
+<text x="1210.0" y="268" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="3" font-family="'SF Mono','Menlo','Consolas','Liberation Mono',monospace">04</text>
 <text x="1210.0" y="318" font-size="26" font-weight="500" fill="#0F1E33" text-anchor="start" letter-spacing="-0.2">Honest status</text>
-<text x="1210.0" y="368" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">Every project separates</text>
-<text x="1210.0" y="397" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">what is implemented and</text>
-<text x="1210.0" y="426" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">tested from what is</text>
-<text x="1210.0" y="455" font-size="19" font-weight="300" fill="#5A7795" text-anchor="start">only planned.</text>
+<text x="1210.0" y="368" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">Every project separates</text>
+<text x="1210.0" y="397" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">what is implemented and</text>
+<text x="1210.0" y="426" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">tested from what is</text>
+<text x="1210.0" y="455" font-size="19" font-weight="300" fill="#46617E" text-anchor="start">only planned.</text>
 </g>
 <rect x="0.5" y="0.5" width="1599" height="559" rx="18" fill="none" stroke="#CBD7E4" stroke-width="1"/>
 </svg>

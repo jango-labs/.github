@@ -17,36 +17,36 @@
 <rect width="800" height="600" fill="url(#gdigrid)"/>
 <rect width="800" height="600" fill="url(#gdiglow)"/>
 <circle cx="652" cy="128" r="64" fill="#2F6FAE" fill-opacity="0.06" stroke="#2F6FAE" stroke-opacity="0.6"/>
-<ellipse cx="652" cy="128" rx="19.2" ry="64" fill="none" stroke="#2B7C95" stroke-opacity="0.3"/>
-<ellipse cx="652" cy="128" rx="39.7" ry="64" fill="none" stroke="#2B7C95" stroke-opacity="0.3"/>
-<ellipse cx="652" cy="128" rx="56.3" ry="64" fill="none" stroke="#2B7C95" stroke-opacity="0.3"/>
-<ellipse cx="652" cy="88" rx="50.0" ry="6.0" fill="none" stroke="#2B7C95" stroke-opacity="0.25"/>
-<ellipse cx="652" cy="110" rx="61.4" ry="7.4" fill="none" stroke="#2B7C95" stroke-opacity="0.25"/>
-<ellipse cx="652" cy="128" rx="64.0" ry="7.7" fill="none" stroke="#2B7C95" stroke-opacity="0.25"/>
-<ellipse cx="652" cy="146" rx="61.4" ry="7.4" fill="none" stroke="#2B7C95" stroke-opacity="0.25"/>
-<ellipse cx="652" cy="168" rx="50.0" ry="6.0" fill="none" stroke="#2B7C95" stroke-opacity="0.25"/>
-<ellipse cx="652" cy="128" rx="86" ry="22" transform="rotate(-18 652 128)" fill="none" stroke="#2B7C95" stroke-opacity="0.55" stroke-dasharray="2 5"/>
-<circle cx="632" cy="102" r="3" fill="#2B7C95"/><circle cx="632" cy="102" r="9" fill="#2B7C95" fill-opacity="0.15"/>
-<circle cx="680" cy="136" r="3" fill="#2B7C95"/><circle cx="680" cy="136" r="9" fill="#2B7C95" fill-opacity="0.15"/>
-<circle cx="646" cy="162" r="3" fill="#2B7C95"/><circle cx="646" cy="162" r="9" fill="#2B7C95" fill-opacity="0.15"/>
-<circle cx="692" cy="98" r="3" fill="#2B7C95"/><circle cx="692" cy="98" r="9" fill="#2B7C95" fill-opacity="0.15"/>
-<text x="52" y="82" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="4.2">DEFENSE &amp; SECURITY INTELLIGENCE</text>
+<ellipse cx="652" cy="128" rx="19.2" ry="64" fill="none" stroke="#216A80" stroke-opacity="0.3"/>
+<ellipse cx="652" cy="128" rx="39.7" ry="64" fill="none" stroke="#216A80" stroke-opacity="0.3"/>
+<ellipse cx="652" cy="128" rx="56.3" ry="64" fill="none" stroke="#216A80" stroke-opacity="0.3"/>
+<ellipse cx="652" cy="88" rx="50.0" ry="6.0" fill="none" stroke="#216A80" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="110" rx="61.4" ry="7.4" fill="none" stroke="#216A80" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="128" rx="64.0" ry="7.7" fill="none" stroke="#216A80" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="146" rx="61.4" ry="7.4" fill="none" stroke="#216A80" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="168" rx="50.0" ry="6.0" fill="none" stroke="#216A80" stroke-opacity="0.25"/>
+<ellipse cx="652" cy="128" rx="86" ry="22" transform="rotate(-18 652 128)" fill="none" stroke="#216A80" stroke-opacity="0.55" stroke-dasharray="2 5"/>
+<circle cx="632" cy="102" r="3" fill="#216A80"/><circle cx="632" cy="102" r="9" fill="#216A80" fill-opacity="0.15"/>
+<circle cx="680" cy="136" r="3" fill="#216A80"/><circle cx="680" cy="136" r="9" fill="#216A80" fill-opacity="0.15"/>
+<circle cx="646" cy="162" r="3" fill="#216A80"/><circle cx="646" cy="162" r="9" fill="#216A80" fill-opacity="0.15"/>
+<circle cx="692" cy="98" r="3" fill="#216A80"/><circle cx="692" cy="98" r="9" fill="#216A80" fill-opacity="0.15"/>
+<text x="52" y="82" font-size="15" font-weight="600" fill="#216A80" text-anchor="start" letter-spacing="4.2">DEFENSE &amp; SECURITY INTELLIGENCE</text>
 <text x="52" y="140" font-size="42" font-weight="600" fill="#0F1E33" text-anchor="start" letter-spacing="-0.6">Global Defense</text>
 <text x="52" y="188" font-size="42" font-weight="600" fill="#0F1E33" text-anchor="start" letter-spacing="-0.6">Intelligence</text>
-<text x="52" y="238" font-size="21" font-weight="300" fill="#5A7795" text-anchor="start">Public defense reporting organised by country and</text>
-<text x="52" y="269" font-size="21" font-weight="300" fill="#5A7795" text-anchor="start">domain on an interactive 3D globe, with a daily</text>
-<text x="52" y="300" font-size="21" font-weight="300" fill="#5A7795" text-anchor="start">briefing in which every statement is cited.</text>
+<text x="52" y="238" font-size="21" font-weight="300" fill="#46617E" text-anchor="start">Public defense reporting organised by country and</text>
+<text x="52" y="269" font-size="21" font-weight="300" fill="#46617E" text-anchor="start">domain on an interactive 3D globe, with a daily</text>
+<text x="52" y="300" font-size="21" font-weight="300" fill="#46617E" text-anchor="start">briefing in which every statement is cited.</text>
 <line x1="52" y1="388" x2="748" y2="388" stroke="#2F6FAE" stroke-opacity="0.22"/>
-<rect x="52" y="420" width="10" height="2" fill="#2B7C95"/>
+<rect x="52" y="420" width="10" height="2" fill="#216A80"/>
 <text x="76" y="428" font-size="19" font-weight="400" fill="#0F1E33" text-anchor="start" opacity="0.92">Statement-level citation validation</text>
-<rect x="52" y="454" width="10" height="2" fill="#2B7C95"/>
+<rect x="52" y="454" width="10" height="2" fill="#216A80"/>
 <text x="76" y="462" font-size="19" font-weight="400" fill="#0F1E33" text-anchor="start" opacity="0.92">Evidence levels for market intelligence</text>
-<rect x="52" y="488" width="10" height="2" fill="#2B7C95"/>
+<rect x="52" y="488" width="10" height="2" fill="#216A80"/>
 <text x="76" y="496" font-size="19" font-weight="400" fill="#0F1E33" text-anchor="start" opacity="0.92">Multilingual intake with provenance</text>
 <rect x="52" y="536" width="126" height="34" rx="17" fill="#2F6FAE" fill-opacity="0.16" stroke="#2F6FAE" stroke-opacity="0.6"/>
 <text x="114.9" y="558" dx="0.3" font-size="14" font-weight="600" fill="#0F1E33" text-anchor="middle" letter-spacing="0.6">IN ACTIVE USE</text>
-<text x="195.8" y="558" font-size="15" font-weight="500" fill="#5E738A" text-anchor="start" letter-spacing="0.3">v1.0.0-rc.1  ·  Community Edition  ·  262 tests</text>
-<text x="748" y="558" font-size="13" font-weight="600" fill="#2B7C95" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
+<text x="195.8" y="558" font-size="15" font-weight="500" fill="#4B6076" text-anchor="start" letter-spacing="0.3">v1.0.0-rc.1  ·  Community Edition  ·  262 tests</text>
+<text x="748" y="558" font-size="13" font-weight="600" fill="#216A80" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
 </g>
 <rect x="0.5" y="0.5" width="799" height="599" rx="22" fill="none" stroke="#CBD7E4" stroke-width="1"/>
 </svg>

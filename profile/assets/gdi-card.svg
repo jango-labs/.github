@@ -45,7 +45,7 @@
 <text x="76" y="496" font-size="19" font-weight="400" fill="#F2F6FC" text-anchor="start" opacity="0.92">Multilingual intake with provenance</text>
 <rect x="52" y="536" width="126" height="34" rx="17" fill="#478BC9" fill-opacity="0.16" stroke="#478BC9" stroke-opacity="0.6"/>
 <text x="114.9" y="558" dx="0.3" font-size="14" font-weight="600" fill="#F2F6FC" text-anchor="middle" letter-spacing="0.6">IN ACTIVE USE</text>
-<text x="195.8" y="558" font-size="15" font-weight="500" fill="#7F95AB" text-anchor="start" letter-spacing="0.3">v1.0.0-rc.1  ·  Community Edition  ·  262 tests</text>
+<text x="195.8" y="558" font-size="15" font-weight="500" fill="#93A9BE" text-anchor="start" letter-spacing="0.3">v1.0.0-rc.1  ·  Community Edition  ·  262 tests</text>
 <text x="748" y="558" font-size="13" font-weight="600" fill="#6CB1C6" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
 </g>
 <rect x="0.5" y="0.5" width="799" height="599" rx="22" fill="none" stroke="#22374F" stroke-width="1"/>

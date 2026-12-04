@@ -2,7 +2,7 @@
 <title>01 — Flagship: The platform at the centre</title>
 <rect width="1600" height="190" fill="none"/>
 <line x1="0" y1="40" x2="1600" y2="40" stroke="#2F6FAE" stroke-opacity="0.35"/>
-<rect x="0" y="38" width="120" height="4" fill="#2B7C95"/>
+<rect x="0" y="38" width="120" height="4" fill="#216A80"/>
 <text x="0" y="92" font-size="15" font-weight="600" fill="#2F6FAE" text-anchor="start" letter-spacing="4.2">01 — FLAGSHIP</text>
-<text x="0" y="140" font-size="40" font-weight="300" fill="#5A7795" text-anchor="start" letter-spacing="-0.3">The platform at the centre</text>
+<text x="0" y="140" font-size="40" font-weight="300" fill="#46617E" text-anchor="start" letter-spacing="-0.3">The platform at the centre</text>
 </svg>
