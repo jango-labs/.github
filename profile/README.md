@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jango-labs/ai-universe"><img src="assets/ai-universe-hero.svg" width="100%" alt="AI Universe — a private multi-agent AI ecosystem: ten specialist agents, one safety gateway, 445 automated tests. Beta, v0.9.0."></a>
+  <a href="https://github.com/jango-labs/ai-universe"><img src="assets/ai-universe-hero.svg" width="100%" alt="AI Universe — a private multi-agent AI ecosystem: ten specialist agents, one safety gateway, 445 automated tests. In active use; Community Edition release candidate v1.0.0-rc.1."></a>
 </p>
 
 <p align="center">
@@ -19,18 +19,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jango-labs/oracle-second-brain"><img src="assets/oracle-card.svg" width="49%" alt="The Oracle — AI second brain. Beta, 313 tests."></a>
-  <a href="https://github.com/jango-labs/global-defense-intelligence"><img src="assets/gdi-card.svg" width="49%" alt="Global Defense Intelligence — cited defense reporting on a 3D globe. Beta, 262 tests."></a>
+  <a href="https://github.com/jango-labs/oracle-second-brain"><img src="assets/oracle-card.svg" width="49%" alt="The Oracle — AI second brain. In active use; Community Edition v1.0.0-rc.1, 313 tests."></a>
+  <a href="https://github.com/jango-labs/global-defense-intelligence"><img src="assets/gdi-card.svg" width="49%" alt="Global Defense Intelligence — cited defense reporting on a 3D globe. In active use; Community Edition v1.0.0-rc.1, 262 tests."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jango-labs/geofusion-ai"><img src="assets/geofusion-card.svg" width="49%" alt="GeoFusion AI — local geospatial data fusion. Beta demonstration, 138 tests."></a>
-  <a href="https://github.com/jango-labs/govcon-intelligence-agent"><img src="assets/govcon-card.svg" width="49%" alt="GovCon Intelligence Agent — federal contracting opportunities with transparent scoring. Beta."></a>
+  <a href="https://github.com/jango-labs/geofusion-ai"><img src="assets/geofusion-card.svg" width="49%" alt="GeoFusion AI — local geospatial data fusion. Public Demonstration Edition v1.1.0, 138 tests."></a>
+  <a href="https://github.com/jango-labs/govcon-intelligence-agent"><img src="assets/govcon-card.svg" width="49%" alt="GovCon Intelligence Agent — federal contracting opportunities with transparent scoring. Release candidate v1.0.0-rc.1."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jango-labs/ai-photovault"><img src="assets/photovault-card.svg" width="49%" alt="AI PhotoVault — self-hosted photography library with semantic search. Release candidate."></a>
-  <a href="https://github.com/jango-labs/ai-prompt-library"><img src="assets/prompt-library-card.svg" width="49%" alt="AI Prompt Library — private, local prompt manager. Release candidate."></a>
+  <a href="https://github.com/jango-labs/ai-photovault"><img src="assets/photovault-card.svg" width="49%" alt="AI PhotoVault — self-hosted photography library with semantic search. In active use; release candidate v1.0.0-rc.2."></a>
+  <a href="https://github.com/jango-labs/ai-prompt-library"><img src="assets/prompt-library-card.svg" width="49%" alt="AI Prompt Library — private, local prompt manager. In active use; release candidate v1.0.0-rc.1."></a>
 </p>
 
 <p align="center">

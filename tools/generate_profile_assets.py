@@ -153,7 +153,7 @@ def universe_hero():
         b.append(f'<line x1="{sx}" y1="448" x2="{sx+136}" y2="448" stroke="{BLUE}" stroke-opacity="0.45"/>')
         b.append(t(sx, 504, n, 46, WHITE, 500, ls=-0.5))
         b.append(t(sx, 534, l, 16, MUTED, 400))
-    b.append(t(x, 590, "Beta  ·  v0.9.0  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP", 16, "#6F86A0", 500, ls=0.6))
+    b.append(t(x, 590, "In active use  ·  Community Edition v1.0.0-rc.1  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP", 16, "#6F86A0", 500, ls=0.6))
     # orbital agent diagram
     cx, cy = 1170, 320
     for r, op, dash in [(250, .10, ""), (205, .22, ""), (118, .35, "3 6"), (60, .5, "")]:
@@ -365,33 +365,33 @@ CARDS = [
     card("oracle-card.svg", "oracle", "AI second brain", "The Oracle",
          "A private, local-first memory: capture what you already receive, let a local model file the facts, and get answers that arrive with their evidence.",
          ["Immutable originals, plain-Markdown vault", "Hybrid retrieval with cited answers", "Uncertain facts wait for owner review"],
-         "BETA · v0.9.0", "313 tests  ·  Python · FastAPI · Ollama",
-         "The Oracle — AI second brain. Local-first knowledge with cited answers. Beta, 313 tests."),
+         "IN ACTIVE USE", "v1.0.0-rc.1  ·  Community Edition  ·  313 tests",
+         "The Oracle — AI second brain. Local-first knowledge with cited answers. In active use; Community Edition release candidate v1.0.0-rc.1, 313 tests."),
     card("gdi-card.svg", "gdi", "Defense & security intelligence", ["Global Defense", "Intelligence"],
          "Public defense reporting organised by country and domain on an interactive 3D globe, with a daily briefing in which every statement is cited.",
          ["Statement-level citation validation", "Evidence levels for market intelligence", "Multilingual intake with provenance"],
-         "BETA · v0.9.0", "262 tests  ·  Python · PostgreSQL · Three.js",
-         "Global Defense Intelligence — cited defense reporting on a 3D globe. Beta, 262 tests.", title_size=42),
+         "IN ACTIVE USE", "v1.0.0-rc.1  ·  Community Edition  ·  262 tests",
+         "Global Defense Intelligence — cited defense reporting on a 3D globe. In active use; Community Edition release candidate v1.0.0-rc.1, 262 tests.", title_size=42),
     card("geofusion-card.svg", "geo", "Geospatial data fusion", "GeoFusion AI",
          "Fuses public aviation, maritime, weather, hazard and infrastructure data. Deterministic analysis computes the answer; a local model explains it.",
          ["Eight investigation scenarios", "Live aviation with flight analysis", "AI execution trace for every answer"],
-         "BETA · v1.1.0", "138 tests  ·  Python · Next.js · Ollama",
-         "GeoFusion AI — local geospatial data fusion with deterministic analysis. Beta demonstration, 138 tests."),
+         "PUBLIC DEMONSTRATION EDITION", "v1.1.0  ·  138 tests",
+         "GeoFusion AI — local geospatial data fusion with deterministic analysis. Public Demonstration Edition v1.1.0, 138 tests."),
     card("govcon-card.svg", "govcon", "Federal opportunity intelligence", ["GovCon Intelligence", "Agent"],
          "Finds U.S. federal contracting opportunities in free public sources, detects what changed and scores each with a transparent six-factor model.",
          ["New, changed and recompete detection", "Daily seven-sheet Excel report", "Plain-English questions, answered from data"],
-         "BETA", "Node.js 24 · SQLite · optional LLM",
-         "GovCon Intelligence Agent — federal contracting opportunities scored with a transparent six-factor model. Beta.", title_size=42),
+         "RELEASE CANDIDATE", "v1.0.0-rc.1  ·  38 tests  ·  Node.js 24 · SQLite",
+         "GovCon Intelligence Agent — federal contracting opportunities scored with a transparent six-factor model. Release candidate v1.0.0-rc.1, 38 tests.", title_size=42),
     card("photovault-card.svg", "photo", "Photography library", "AI PhotoVault",
          "A private, self-hosted photography library with meaning-based search and intelligent curation. Originals are never modified.",
          ["Natural-language and visual-similarity search", "AI Curator with plain-language reasons", "Duplicates, versions and offline map"],
-         "RC · v1.0.0-rc.2", "PostgreSQL · pgvector · Ollama",
-         "AI PhotoVault — self-hosted photography library with semantic search and curation. Release candidate."),
+         "IN ACTIVE USE", "v1.0.0-rc.2  ·  Release Candidate  ·  530 tests",
+         "AI PhotoVault — self-hosted photography library with semantic search and curation. In active use; release candidate v1.0.0-rc.2, 530 tests."),
     card("prompt-library-card.svg", "prompt", "Prompt management", "AI Prompt Library",
          "Keep the prompts that work and find them in seconds with forgiving search. No cloud, no account, no tracking.",
          ["Full-text search with typo tolerance", "JSON and CSV import with duplicate checks", "Copy straight into Claude, ChatGPT or Gemini"],
-         "RC · v1.0.0-rc.1", "Next.js · SQLite · FTS5",
-         "AI Prompt Library — private, local prompt manager with forgiving search. Release candidate."),
+         "IN ACTIVE USE", "v1.0.0-rc.1  ·  Release Candidate  ·  Next.js · SQLite",
+         "AI Prompt Library — private, local prompt manager with forgiving search. In active use; release candidate v1.0.0-rc.1."),
 ]
 
 
