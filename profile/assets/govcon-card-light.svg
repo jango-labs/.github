@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="GovCon Intelligence Agent — federal contracting opportunities scored with a transparent six-factor model. In active use; public release candidate v1.0.0-rc.1, 38 tests." font-family="'SF Pro Display','SF Pro Text','Helvetica Neue','Segoe UI',Helvetica,Arial,sans-serif">
+<title>GovCon Intelligence Agent — federal contracting opportunities scored with a transparent six-factor model. In active use; public release candidate v1.0.0-rc.1, 38 tests.</title>
+<defs>
+  <linearGradient id="govcbg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#F7FAFD"/><stop offset="0.6" stop-color="#F1F5FA"/><stop offset="1" stop-color="#EAF0F7"/>
+  </linearGradient>
+  <radialGradient id="govcglow" cx="0.85" cy="0.12" r="0.6">
+    <stop offset="0" stop-color="#2F6FAE" stop-opacity="0.22"/><stop offset="0.55" stop-color="#2F6FAE" stop-opacity="0.05"/><stop offset="1" stop-color="#2F6FAE" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="govcgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#0F1E33" stroke-opacity="0.025" stroke-width="1"/>
+  </pattern>
+  <clipPath id="govcclip"><rect width="800" height="600" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#govcclip)">
+<rect width="800" height="600" fill="url(#govcbg)"/>
+<rect width="800" height="600" fill="url(#govcgrid)"/>
+<rect width="800" height="600" fill="url(#govcglow)"/>
+<polygon points="652.0,66.0 705.7,97.0 705.7,159.0 652.0,190.0 598.3,159.0 598.3,97.0" fill="none" stroke="#2F6FAE" stroke-opacity="0.45"/>
+<polygon points="652.0,87.1 687.4,107.5 687.4,148.5 652.0,168.9 616.6,148.5 616.6,107.5" fill="none" stroke="#2F6FAE" stroke-opacity="0.38"/>
+<polygon points="652.0,107.5 669.7,117.8 669.7,138.2 652.0,148.5 634.3,138.2 634.3,117.8" fill="none" stroke="#2F6FAE" stroke-opacity="0.32"/>
+<line x1="652" y1="128" x2="652.0" y2="66.0" stroke="#2F6FAE" stroke-opacity="0.3"/>
+<line x1="652" y1="128" x2="705.7" y2="97.0" stroke="#2F6FAE" stroke-opacity="0.3"/>
+<line x1="652" y1="128" x2="705.7" y2="159.0" stroke="#2F6FAE" stroke-opacity="0.3"/>
+<line x1="652" y1="128" x2="652.0" y2="190.0" stroke="#2F6FAE" stroke-opacity="0.3"/>
+<line x1="652" y1="128" x2="598.3" y2="159.0" stroke="#2F6FAE" stroke-opacity="0.3"/>
+<line x1="652" y1="128" x2="598.3" y2="97.0" stroke="#2F6FAE" stroke-opacity="0.3"/>
+<polygon points="652.0,72.2 685.3,108.8 692.3,151.2 652.0,162.1 609.0,152.8 627.8,114.0" fill="#2B7C95" fill-opacity="0.16" stroke="#2B7C95" stroke-width="1.6"/>
+<circle cx="652.0" cy="72.2" r="3" fill="#2B7C95"/>
+<circle cx="685.3" cy="108.8" r="3" fill="#2B7C95"/>
+<circle cx="692.3" cy="151.2" r="3" fill="#2B7C95"/>
+<circle cx="652.0" cy="162.1" r="3" fill="#2B7C95"/>
+<circle cx="609.0" cy="152.8" r="3" fill="#2B7C95"/>
+<circle cx="627.8" cy="114.0" r="3" fill="#2B7C95"/>
+<text x="52" y="82" font-size="15" font-weight="600" fill="#2B7C95" text-anchor="start" letter-spacing="4.2">FEDERAL OPPORTUNITY INTELLIGENCE</text>
+<text x="52" y="140" font-size="42" font-weight="600" fill="#0F1E33" text-anchor="start" letter-spacing="-0.6">GovCon Intelligence</text>
+<text x="52" y="188" font-size="42" font-weight="600" fill="#0F1E33" text-anchor="start" letter-spacing="-0.6">Agent</text>
+<text x="52" y="238" font-size="21" font-weight="300" fill="#5A7795" text-anchor="start">Finds U.S. federal contracting opportunities in</text>
+<text x="52" y="269" font-size="21" font-weight="300" fill="#5A7795" text-anchor="start">free public sources, detects what changed and</text>
+<text x="52" y="300" font-size="21" font-weight="300" fill="#5A7795" text-anchor="start">scores each with a transparent six-factor model.</text>
+<line x1="52" y1="388" x2="748" y2="388" stroke="#2F6FAE" stroke-opacity="0.22"/>
+<rect x="52" y="420" width="10" height="2" fill="#2B7C95"/>
+<text x="76" y="428" font-size="19" font-weight="400" fill="#0F1E33" text-anchor="start" opacity="0.92">New, changed and recompete detection</text>
+<rect x="52" y="454" width="10" height="2" fill="#2B7C95"/>
+<text x="76" y="462" font-size="19" font-weight="400" fill="#0F1E33" text-anchor="start" opacity="0.92">Daily seven-sheet Excel report</text>
+<rect x="52" y="488" width="10" height="2" fill="#2B7C95"/>
+<text x="76" y="496" font-size="19" font-weight="400" fill="#0F1E33" text-anchor="start" opacity="0.92">Plain-English questions, answered from data</text>
+<rect x="52" y="536" width="126" height="34" rx="17" fill="#2F6FAE" fill-opacity="0.16" stroke="#2F6FAE" stroke-opacity="0.6"/>
+<text x="114.9" y="558" dx="0.3" font-size="14" font-weight="600" fill="#0F1E33" text-anchor="middle" letter-spacing="0.6">IN ACTIVE USE</text>
+<text x="195.8" y="558" font-size="15" font-weight="500" fill="#5E738A" text-anchor="start" letter-spacing="0.3">v1.0.0-rc.1  ·  Release Candidate  ·  38 tests</text>
+<text x="748" y="558" font-size="13" font-weight="600" fill="#2B7C95" text-anchor="end" letter-spacing="2.2">VIEW  →</text>
+</g>
+<rect x="0.5" y="0.5" width="799" height="599" rx="22" fill="none" stroke="#CBD7E4" stroke-width="1"/>
+</svg>
