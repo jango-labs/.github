@@ -453,7 +453,7 @@ def footer():
     b.append(t(cx, 158, "An independent portfolio of applied-AI systems by Jango Unwalla", 19, MUTED, 300, "middle"))
     b.append(t(cx, 192, "Conceived and directed by a person  ·  built with AI-assisted development  ·  MIT licensed", 15, "#93A9BE", 500, "middle", ls=0.6))
     b.append(frame(W, H, 18))
-    return svg(W, H, "\n".join(b), "Jango Labs — an independent portfolio of applied-AI systems by Jango Unwalla. MIT licensed.")
+    return svg(W, H, "\n".join(b), "Jango Labs — an independent portfolio of applied-AI systems by Jango Unwalla. Conceived and directed by a person, built with AI-assisted development. MIT licensed.")
 
 
 files = {"jango-labs-hero.svg": hero(), "ai-universe-hero.svg": universe_hero(),

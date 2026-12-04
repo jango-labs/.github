@@ -42,5 +42,5 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg"><img src="assets/footer-light.svg" width="100%" alt="Jango Labs — an independent portfolio of applied-AI systems by Jango Unwalla. MIT licensed."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer.svg"><img src="assets/footer-light.svg" width="100%" alt="Jango Labs — an independent portfolio of applied-AI systems by Jango Unwalla. Conceived and directed by a person, built with AI-assisted development. MIT licensed."></picture>
 </p>
