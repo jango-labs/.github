@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://github.com/jango-labs/geofusion-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/geofusion-card.svg"><img src="assets/geofusion-card-light.svg" width="49%" alt="GeoFusion AI — local geospatial data fusion. Public Demonstration Edition v1.1.0, 138 tests."></picture></a>
-  <a href="https://github.com/jango-labs/govcon-intelligence-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/govcon-card.svg"><img src="assets/govcon-card-light.svg" width="49%" alt="GovCon Intelligence Agent — federal contracting opportunities with transparent scoring. Release candidate v1.0.0-rc.1."></picture></a>
+  <a href="https://github.com/jango-labs/govcon-intelligence-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/govcon-card.svg"><img src="assets/govcon-card-light.svg" width="49%" alt="GovCon Intelligence Agent — federal contracting opportunities with transparent scoring. In active use; public release candidate v1.0.0-rc.1."></picture></a>
 </p>
 
 <p align="center">
