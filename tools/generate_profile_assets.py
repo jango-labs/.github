@@ -385,13 +385,13 @@ CARDS = [
     card("photovault-card.svg", "photo", "Photography library", "AI PhotoVault",
          "A private, self-hosted photography library with meaning-based search and intelligent curation. Originals are never modified.",
          ["Natural-language and visual-similarity search", "AI Curator with plain-language reasons", "Duplicates, versions and offline map"],
-         "IN ACTIVE USE", "v1.0.0-rc.2  ·  Release Candidate  ·  530 tests",
-         "AI PhotoVault — self-hosted photography library with semantic search and curation. In active use; release candidate v1.0.0-rc.2, 530 tests."),
+         "IN ACTIVE USE", "v1.0.0  ·  Stable Release  ·  530 tests",
+         "AI PhotoVault — self-hosted photography library with semantic search and curation. In active use; stable release v1.0.0, 530 tests."),
     card("prompt-library-card.svg", "prompt", "Prompt management", "AI Prompt Library",
          "Keep the prompts that work and find them in seconds with forgiving search. No cloud, no account, no tracking.",
          ["Full-text search with typo tolerance", "JSON and CSV import with duplicate checks", "Copy straight into Claude, ChatGPT or Gemini"],
-         "IN ACTIVE USE", "v1.0.0-rc.1  ·  Release Candidate  ·  Next.js · SQLite",
-         "AI Prompt Library — private, local prompt manager with forgiving search. In active use; release candidate v1.0.0-rc.1."),
+         "IN ACTIVE USE", "v1.0.0  ·  Stable Release  ·  Next.js · SQLite",
+         "AI Prompt Library — private, local prompt manager with forgiving search. In active use; stable release v1.0.0."),
 ]
 
 
