@@ -29,8 +29,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jango-labs/ai-photovault"><img src="assets/photovault-card.svg" width="49%" alt="AI PhotoVault — self-hosted photography library with semantic search. In active use; release candidate v1.0.0-rc.2."></a>
-  <a href="https://github.com/jango-labs/ai-prompt-library"><img src="assets/prompt-library-card.svg" width="49%" alt="AI Prompt Library — private, local prompt manager. In active use; release candidate v1.0.0-rc.1."></a>
+  <a href="https://github.com/jango-labs/ai-photovault"><img src="assets/photovault-card.svg" width="49%" alt="AI PhotoVault — self-hosted photography library with semantic search. In active use; stable release v1.0.0."></a>
+  <a href="https://github.com/jango-labs/ai-prompt-library"><img src="assets/prompt-library-card.svg" width="49%" alt="AI Prompt Library — private, local prompt manager. In active use; stable release v1.0.0."></a>
 </p>
 
 <p align="center">
