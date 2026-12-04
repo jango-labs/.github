@@ -66,6 +66,30 @@ def frame(w, h, rx):
     return (f'</g>\n<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="{rx}" fill="none" stroke="{HAIR}" stroke-width="1"/>')
 
 
+# ---------------------------------------------------------------- adaptive theme
+# Every asset is drawn once in the dark palette; its light twin (<name>-light.svg) swaps colours only,
+# so both themes share one layout. READMEs pick the twin with <picture> + prefers-color-scheme.
+LIGHT = {
+    "#0B1424": "#F7FAFD", "#0D1829": "#F1F5FA", "#111827": "#EAF0F7",   # background gradient
+    "#13273D": "#E3EBF4", "#16324E": "#D6E5F3", "#22374F": "#CBD7E4",   # panels, accent panel, hairline
+    "#F2F6FC": "#0F1E33", "#FFFFFF": "#0F1E33", "#C8D7E8": "#2E4A6B",   # primary type
+    "#A9BED0": "#5A7795", "#7F95AB": "#5E738A", "#6F86A0": "#5E738A",   # secondary type
+    "#478BC9": "#2F6FAE", "#6CB1C6": "#2B7C95",                         # blue and cyan accents
+}
+
+
+def to_light(svg_text):
+    import re
+    return re.sub(r"#[0-9A-Fa-f]{6}\b", lambda m: LIGHT.get(m.group(0).upper(), m.group(0)), svg_text)
+
+
+def write_themed(out, files):
+    """Write each asset (dark palette) and its light twin."""
+    for name, content in files.items():
+        (out / name).write_text(content)
+        (out / name.replace(".svg", "-light.svg")).write_text(to_light(content))
+
+
 def overline(x, y, s, anchor="start", fill=CYAN):
     return t(x, y, s.upper(), 15, fill, 600, anchor, ls=4.2)
 
@@ -125,7 +149,7 @@ def section(name, kicker, title, sub):
     b.append(f'<line x1="0" y1="40" x2="{W}" y2="40" stroke="{BLUE}" stroke-opacity="0.35"/>')
     b.append(f'<rect x="0" y="38" width="120" height="4" fill="{CYAN}"/>')
     b.append(t(0, 92, kicker.upper(), 15, BLUE, 600, ls=4.2))
-    b.append(t(0, 140, title, 40, "#5A7795", 300, ls=-0.3))
+    b.append(t(0, 140, title, 40, MUTED, 300, ls=-0.3))
     if sub:
         b.append(t(0, 176, sub, 19, "#7F95AB", 400))
     return name, svg(W, H, "\n".join(b), f"{kicker}: {title}")
@@ -440,6 +464,5 @@ for name, content in [section("section-flagship.svg", "01 — Flagship", "The pl
                       section("section-portfolio.svg", "02 — Portfolio", "Systems built for specific problems", ""),
                       section("section-principles.svg", "03 — Principles", "What does not change between projects", "")]:
     files[name] = content
-for name, content in files.items():
-    (OUT / name).write_text(content)
+write_themed(OUT, files)
 print("\n".join(sorted(files)))
