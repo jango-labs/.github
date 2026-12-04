@@ -73,8 +73,8 @@ LIGHT = {
     "#0B1424": "#F7FAFD", "#0D1829": "#F1F5FA", "#111827": "#EAF0F7",   # background gradient
     "#13273D": "#E3EBF4", "#16324E": "#D6E5F3", "#22374F": "#CBD7E4",   # panels, accent panel, hairline
     "#F2F6FC": "#0F1E33", "#FFFFFF": "#0F1E33", "#C8D7E8": "#2E4A6B",   # primary type
-    "#A9BED0": "#5A7795", "#7F95AB": "#5E738A", "#6F86A0": "#5E738A",   # secondary type
-    "#478BC9": "#2F6FAE", "#6CB1C6": "#2B7C95",                         # blue and cyan accents
+    "#A9BED0": "#46617E", "#93A9BE": "#4B6076",                         # secondary type (>= 5.6:1 on light cards)
+    "#478BC9": "#2F6FAE", "#6CB1C6": "#216A80",                         # blue and cyan accents (>= 4.6:1 / 5.3:1)
 }
 
 
@@ -151,7 +151,7 @@ def section(name, kicker, title, sub):
     b.append(t(0, 92, kicker.upper(), 15, BLUE, 600, ls=4.2))
     b.append(t(0, 140, title, 40, MUTED, 300, ls=-0.3))
     if sub:
-        b.append(t(0, 176, sub, 19, "#7F95AB", 400))
+        b.append(t(0, 176, sub, 19, "#93A9BE", 400))
     return name, svg(W, H, "\n".join(b), f"{kicker}: {title}")
 
 
@@ -177,7 +177,7 @@ def universe_hero():
         b.append(f'<line x1="{sx}" y1="448" x2="{sx+136}" y2="448" stroke="{BLUE}" stroke-opacity="0.45"/>')
         b.append(t(sx, 504, n, 46, WHITE, 500, ls=-0.5))
         b.append(t(sx, 534, l, 16, MUTED, 400))
-    b.append(t(x, 590, "In active use  ·  Community Edition v1.0.0-rc.1  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP", 16, "#6F86A0", 500, ls=0.6))
+    b.append(t(x, 590, "In active use  ·  Community Edition v1.0.0-rc.1  ·  MIT  ·  Node.js 24 · SQLite · Ollama · MCP", 16, "#93A9BE", 500, ls=0.6))
     # orbital agent diagram
     cx, cy = 1170, 320
     for r, op, dash in [(250, .10, ""), (205, .22, ""), (118, .35, "3 6"), (60, .5, "")]:
@@ -379,7 +379,7 @@ def card(fname, kind, kicker, title, desc, feats, status, meta, alt, title_size=
     sw = 14 + len(status) * 8.6
     b.append(f'<rect x="{x}" y="{by-22}" width="{sw:.0f}" height="34" rx="17" fill="{BLUE}" fill-opacity="0.16" stroke="{BLUE}" stroke-opacity="0.6"/>')
     b.append(t(round(x + sw / 2, 1), by, status, 14, WHITE, 600, "middle", ls=0.6))
-    b.append(t(round(x + sw + 18, 1), by, meta, 15, "#7F95AB", 500, ls=0.3))
+    b.append(t(round(x + sw + 18, 1), by, meta, 15, "#93A9BE", 500, ls=0.3))
     b.append(t(W - 52, by, "VIEW  →", 13, CYAN, 600, "end", ls=2.2))
     b.append(frame(W, H, 22))
     return fname, svg(W, H, "\n".join(b), alt)
@@ -451,7 +451,7 @@ def footer():
     b.append(t(cx, 96, "JANGO LABS", 26, WHITE, 600, "middle", ls=12))
     b.append(f'<line x1="{cx-22}" y1="120" x2="{cx+22}" y2="120" stroke="{CYAN}" stroke-opacity="0.8"/>')
     b.append(t(cx, 158, "An independent portfolio of applied-AI systems by Jango Unwalla", 19, MUTED, 300, "middle"))
-    b.append(t(cx, 192, "Conceived and directed by a person  ·  built with AI-assisted development  ·  MIT licensed", 15, "#6F86A0", 500, "middle", ls=0.6))
+    b.append(t(cx, 192, "Conceived and directed by a person  ·  built with AI-assisted development  ·  MIT licensed", 15, "#93A9BE", 500, "middle", ls=0.6))
     b.append(frame(W, H, 18))
     return svg(W, H, "\n".join(b), "Jango Labs — an independent portfolio of applied-AI systems by Jango Unwalla. MIT licensed.")
 

@@ -21,7 +21,7 @@
 <text x="800" y="96" dx="6.0" font-size="26" font-weight="600" fill="#F2F6FC" text-anchor="middle" letter-spacing="12">JANGO LABS</text>
 <line x1="778" y1="120" x2="822" y2="120" stroke="#6CB1C6" stroke-opacity="0.8"/>
 <text x="800" y="158" font-size="19" font-weight="300" fill="#A9BED0" text-anchor="middle">An independent portfolio of applied-AI systems by Jango Unwalla</text>
-<text x="800" y="192" dx="0.3" font-size="15" font-weight="500" fill="#6F86A0" text-anchor="middle" letter-spacing="0.6">Conceived and directed by a person  ·  built with AI-assisted development  ·  MIT licensed</text>
+<text x="800" y="192" dx="0.3" font-size="15" font-weight="500" fill="#93A9BE" text-anchor="middle" letter-spacing="0.6">Conceived and directed by a person  ·  built with AI-assisted development  ·  MIT licensed</text>
 </g>
 <rect x="0.5" y="0.5" width="1599" height="259" rx="18" fill="none" stroke="#22374F" stroke-width="1"/>
 </svg>
